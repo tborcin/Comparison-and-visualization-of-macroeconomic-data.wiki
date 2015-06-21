@@ -1,1 +1,0 @@
-\>\>[home](https://github.com/tborcin/Comparison-and-visualization-of-macroeconomic-data/wiki)

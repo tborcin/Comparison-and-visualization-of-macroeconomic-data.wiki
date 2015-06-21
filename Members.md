@@ -1,8 +1,8 @@
 # Členovia tímu
-* Bc. Tomáš Borčin
-* Bc. Lukáš Buzga
-* Bc. Marián Čamák
-* Mikuláš Mráz
+* Bc. Tomáš Borčin - _web_
+* Bc. Lukáš Buzga - _grafy a mapy_
+* Bc. Marián Čamák - _XSLT transformácia_
+* Mikuláš Mráz - _prevod dát do XML_
 
 # Zadávatelia projektu
 * RNDr. Adam Rambousek

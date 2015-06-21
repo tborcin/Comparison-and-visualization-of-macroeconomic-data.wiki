@@ -1,6 +1,6 @@
 # XML
-* [XSLT Transformation](http://mb138.freetzi.com/database_transformation.html)
-*
+* [XML Schema](http://mb138.freetzi.com/XML%20Schema/database_schema.html)
+* [XSLT Transformation](http://mb138.freetzi.com/XSLT%20Transformation/database_transformation.html)
 
 
 # Javadoc

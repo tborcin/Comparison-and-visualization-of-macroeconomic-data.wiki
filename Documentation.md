@@ -12,4 +12,4 @@
 * Tomáš Borčin: [xml](https://github.com/)
 * Lukáš Buzga: [xml](https://github.com/)
 * Marián Čamák: [xml](https://github.com/)
-* Mikuláš Mráz: [xml](https://github.com/tborcin/Comparison-and-visualization-of-macroeconomic-data/wiki/mraz_zaverecna_sprava) [html] (https://github.com/tborcin/Comparison-and-visualization-of-macroeconomic-data/wiki/mraz_zaverecna_sprava)
+* Mikuláš Mráz: [xml](https://github.com/tborcin/Comparison-and-visualization-of-macroeconomic-data/wiki/mraz_zaverecna_sprava) [html] (https://github.com/tborcin/Comparison-and-visualization-of-macroeconomic-data/wiki/mraz_zaverecna_sprava_html)

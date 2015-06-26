@@ -4,7 +4,7 @@
 
 
 # Javadoc
-* [Javadoc pre ...]()
+* [Javadoc pre web](https://github.com/tborcin/Comparison-and-visualization-of-macroeconomic-data/blob/master/javadoc)
 
 # Záverečné správy
 * Tomáš Borčin: [xml](https://github.com/tborcin/Comparison-and-visualization-of-macroeconomic-data/blob/master/doc/Z%C3%A1vere%C4%8Dn%C3%A9%20spr%C3%A1vy/borcin.xml)

@@ -8,4 +8,4 @@ Zo stránky [http://datacatalog.worldbank.org/](http://datacatalog.worldbank.org
 * [Inflation](https://en.wikipedia.org/wiki/Inflation)
 * [Unemployment](https://en.wikipedia.org/wiki/Unemployment)
 
-Z týchto údajov sme pomocou Google Charts vytvorili grafy, pomocou Google API mapy, a pomocou [XSLT transformácie](http://mb138.freetzi.com/XSLT%20Transformation/database_transformation.html) tabuľky, v ktorých prehľadne porovnávame jednotlivé makroekonomické ukazovatele. To všetko zobrazujeme v jednoduchom [webe](http://kore.fi.muni.cz:10139/PB138_project/index.html)[\[2\]](http://cavomd.lukasbuzga.sk/). Tabuľky na webe neobsahujú kvôli prehľadnosti všetky krajiny.
+Z týchto údajov sme pomocou Google Charts vytvorili grafy, pomocou Google API mapy, a pomocou [XSLT transformácie](http://mb138.freetzi.com/XSLT%20Transformation/database_transformation.html) tabuľky, v ktorých prehľadne porovnávame jednotlivé makroekonomické ukazovatele. To všetko zobrazujeme v jednoduchom [webe](http://kore.fi.muni.cz:10139/PB138_project/index.html) [\[2\]](http://cavomd.lukasbuzga.sk/). Tabuľky na webe neobsahujú kvôli prehľadnosti všetky krajiny.
